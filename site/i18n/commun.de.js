@@ -32,7 +32,7 @@ window.OIA_I18N_COMMUN.de = {
         "SEO &amp; GEO audit (SEOPlus!)": "SEO-&amp;-GEO-Audit (SEOPlus!)",
         "Contact": "Kontakt",
         "contact@optimizia.xyz": "contact@optimizia.xyz",
-        "Cagnes-sur-Mer · Côte d'Azur, France<br>&amp; International": "Cagnes-sur-Mer · Côte d'Azur, Frankreich<br>&amp; International",
+        "Cagnes-sur-Mer · Côte d'Azur<br>Béziers · Occitanie<br>France &amp; International": "Cagnes-sur-Mer · Côte d'Azur<br>Béziers · Okzitanien<br>Frankreich &amp; International",
         "© 2026 OptimizIA.xyz · All rights reserved ·": "© 2026 OptimizIA.xyz · Alle Rechte vorbehalten ·",
         "Legal Notice": "Impressum"
     }

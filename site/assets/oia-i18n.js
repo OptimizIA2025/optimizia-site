@@ -40,8 +40,9 @@
        les cles de la nav et du pied de page quittent les dictionnaires de page
        pour le dictionnaire commun. Le 26/10 encore, « Béziers · » rejoint le
        pied de page espagnol et allemand, ou il manquait. Le 12/11, la ville du
-       pied de page devient Cagnes-sur-Mer (T-150). */
-    var VERSION = '11';
+       pied de page devient Cagnes-sur-Mer (T-150). Le 06/12, Béziers y revient
+       en deuxième ligne, à côté de Cagnes-sur-Mer. */
+    var VERSION = '12';
 
     var self = document.currentScript || document.querySelector('script[data-page]');
     var PAGE = (self && self.getAttribute('data-page')) || '';
